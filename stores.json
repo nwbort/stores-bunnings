@@ -2125,13 +2125,13 @@
         "weekDay": "THURSDAY",
         "closed": false,
         "open": "07:00",
-        "close": "19:00"
+        "close": "21:00"
       },
       {
         "weekDay": "FRIDAY",
         "closed": false,
         "open": "07:00",
-        "close": "19:00"
+        "close": "21:00"
       },
       {
         "weekDay": "SATURDAY",
