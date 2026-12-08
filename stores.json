@@ -2370,13 +2370,13 @@
       {
         "weekDay": "MONDAY",
         "closed": false,
-        "open": "08:00",
+        "open": "07:00",
         "close": "21:00"
       },
       {
         "weekDay": "TUESDAY",
         "closed": false,
-        "open": "08:00",
+        "open": "07:00",
         "close": "21:00"
       },
       {
@@ -2401,13 +2401,13 @@
         "weekDay": "SATURDAY",
         "closed": false,
         "open": "08:00",
-        "close": "17:00"
+        "close": "18:00"
       },
       {
         "weekDay": "SUNDAY",
         "closed": false,
-        "open": "11:00",
-        "close": "17:00"
+        "open": "08:00",
+        "close": "18:00"
       }
     ],
     "storeServices": [
@@ -2738,13 +2738,13 @@
       {
         "weekDay": "MONDAY",
         "closed": false,
-        "open": "08:00",
+        "open": "07:00",
         "close": "21:00"
       },
       {
         "weekDay": "TUESDAY",
         "closed": false,
-        "open": "08:00",
+        "open": "07:00",
         "close": "21:00"
       },
       {
@@ -2769,13 +2769,13 @@
         "weekDay": "SATURDAY",
         "closed": false,
         "open": "08:00",
-        "close": "17:00"
+        "close": "18:00"
       },
       {
         "weekDay": "SUNDAY",
         "closed": false,
-        "open": "11:00",
-        "close": "17:00"
+        "open": "08:00",
+        "close": "18:00"
       }
     ],
     "storeServices": [
@@ -3176,13 +3176,13 @@
       {
         "weekDay": "MONDAY",
         "closed": false,
-        "open": "08:00",
+        "open": "07:00",
         "close": "21:00"
       },
       {
         "weekDay": "TUESDAY",
         "closed": false,
-        "open": "08:00",
+        "open": "07:00",
         "close": "21:00"
       },
       {
@@ -3207,13 +3207,13 @@
         "weekDay": "SATURDAY",
         "closed": false,
         "open": "08:00",
-        "close": "17:00"
+        "close": "18:00"
       },
       {
         "weekDay": "SUNDAY",
         "closed": false,
-        "open": "11:00",
-        "close": "17:00"
+        "open": "08:00",
+        "close": "18:00"
       }
     ],
     "storeServices": [
