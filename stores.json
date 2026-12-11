@@ -2388,7 +2388,7 @@
       {
         "weekDay": "THURSDAY",
         "closed": false,
-        "open": "08:00",
+        "open": "07:00",
         "close": "21:00"
       },
       {
@@ -2756,7 +2756,7 @@
       {
         "weekDay": "THURSDAY",
         "closed": false,
-        "open": "08:00",
+        "open": "07:00",
         "close": "21:00"
       },
       {
@@ -3194,7 +3194,7 @@
       {
         "weekDay": "THURSDAY",
         "closed": false,
-        "open": "08:00",
+        "open": "07:00",
         "close": "21:00"
       },
       {
